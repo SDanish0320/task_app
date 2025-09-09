@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456956346312",
+    "project_id": "task-app-f2e38",
+    "storage_bucket": "task-app-f2e38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456956346312:android:9f0cb3edc01cf96ad44afd",
+        "android_client_info": {
+          "package_name": "com.example.flutter_internship_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyaBSIJP6JTeEqX-baadUwWWMM5ghIE28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
